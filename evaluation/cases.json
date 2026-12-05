@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "cases": [
+    {"id":"research-database","objective":"Summarize the database constraints","sources":[{"id":"database","kind":"text","content":"Foreign keys preserve referential integrity. Indexes can speed up reads while adding write and storage overhead."}],"expected":"Foreign keys"},
+    {"id":"research-api","objective":"Outline the API architecture trade-off","sources":[{"id":"api","kind":"text","content":"Server-sent events deliver one-way updates. Commands use HTTP requests."}],"expected":"one-way updates"},
+    {"id":"research-model","objective":"Summarize the model validation procedure","sources":[{"id":"models","kind":"text","content":"Verify structured output, tool calls, and latency on a target model before selecting it."}],"expected":"structured output"},
+    {"id":"research-design","objective":"Explain the repository pattern","sources":[{"id":"patterns","kind":"text","content":"A repository encapsulates persistence operations and keeps them outside application business logic."}],"expected":"persistence operations"},
+    {"id":"research-deploy","objective":"Compare deployment environments","sources":[{"id":"deployment","kind":"text","content":"Containers package application dependencies. Persistent volumes preserve data across container replacement."}],"expected":"Persistent volumes"},
+    {"id":"csv-sales","objective":"Calculate sales revenue","sources":[{"id":"sales","kind":"csv","content":"month,revenue\nJanuary,1200\nFebruary,1500\nMarch,1800"}],"expected":"4500"},
+    {"id":"csv-revenue","objective":"Calculate monthly revenue total","sources":[{"id":"revenue","kind":"csv","content":"month,revenue\nJanuary,24\nFebruary,26"}],"expected":"50"},
+    {"id":"csv-support","objective":"Calculate total support tickets","sources":[{"id":"tickets","kind":"csv","content":"queue,tickets\ngeneral,5\nbilling,6"}],"expected":"11"},
+    {"id":"csv-inventory","objective":"Calculate inventory units","sources":[{"id":"inventory","kind":"csv","content":"sku,units\na,20\nb,15"}],"expected":"35"},
+    {"id":"csv-performance","objective":"Calculate the sum of two latency observations","sources":[{"id":"latency","kind":"csv","content":"service,milliseconds\nui,50\napi,75"}],"expected":"125"},
+    {"id":"mixed-sources","objective":"Combine policy evidence with sales totals","sources":[{"id":"policy","kind":"text","content":"Use validated source data."},{"id":"sales","kind":"csv","content":"month,revenue\nJanuary,12\nFebruary,15"}],"expected":"27"}
+  ]
+}

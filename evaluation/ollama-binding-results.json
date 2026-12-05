@@ -1,0 +1,99 @@
+{
+  "dataset": "1.0",
+  "provider": {
+    "id": "ollama",
+    "available": true,
+    "model": "qwen3:1.7b"
+  },
+  "machine": "x86_64",
+  "metrics": {
+    "single": {
+      "passed": 1,
+      "cases": 1,
+      "mean_wall_ms": 7114.77,
+      "median_wall_ms": 7114.77,
+      "model_calls": 1,
+      "tool_calls": 2
+    },
+    "supervisor": {
+      "passed": 0,
+      "cases": 1,
+      "mean_wall_ms": 17008.42,
+      "median_wall_ms": 17008.42,
+      "model_calls": 2,
+      "tool_calls": 0
+    },
+    "parallel": {
+      "passed": 0,
+      "cases": 1,
+      "mean_wall_ms": 16395.97,
+      "median_wall_ms": 16395.97,
+      "model_calls": 2,
+      "tool_calls": 0
+    }
+  },
+  "runs": [
+    {
+      "case": "research-api",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 7114.77,
+      "active_ms": 7085.2,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": 156,
+      "errors": []
+    },
+    {
+      "case": "research-api",
+      "mode": "supervisor",
+      "checks": {
+        "completed": false,
+        "citations": false,
+        "expected_content": false
+      },
+      "pass": false,
+      "plan_recorded": false,
+      "routing_decisions": 0,
+      "wall_ms": 17008.42,
+      "active_ms": 16990.5,
+      "model_calls": 2,
+      "tool_calls": 0,
+      "input_tokens": 480,
+      "errors": [
+        {
+          "reason": "Duplicate task IDs or task limit exceeded"
+        }
+      ]
+    },
+    {
+      "case": "research-api",
+      "mode": "parallel",
+      "checks": {
+        "completed": false,
+        "citations": false,
+        "expected_content": false
+      },
+      "pass": false,
+      "plan_recorded": false,
+      "routing_decisions": 0,
+      "wall_ms": 16395.97,
+      "active_ms": 16373.4,
+      "model_calls": 2,
+      "tool_calls": 0,
+      "input_tokens": 480,
+      "errors": [
+        {
+          "reason": "Duplicate task IDs or task limit exceeded"
+        }
+      ]
+    }
+  ]
+}

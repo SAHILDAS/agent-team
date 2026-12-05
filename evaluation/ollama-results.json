@@ -1,0 +1,91 @@
+{
+  "dataset": "1.0",
+  "provider": {
+    "id": "ollama",
+    "available": true,
+    "model": "qwen3:1.7b"
+  },
+  "machine": "x86_64",
+  "metrics": {
+    "single": {
+      "passed": 1,
+      "cases": 1,
+      "mean_wall_ms": 7089.77,
+      "median_wall_ms": 7089.77,
+      "model_calls": 1,
+      "tool_calls": 2
+    },
+    "supervisor": {
+      "passed": 0,
+      "cases": 1,
+      "mean_wall_ms": 36169.43,
+      "median_wall_ms": 36169.43,
+      "model_calls": 7,
+      "tool_calls": 2
+    },
+    "parallel": {
+      "passed": 0,
+      "cases": 1,
+      "mean_wall_ms": 25594.54,
+      "median_wall_ms": 25594.54,
+      "model_calls": 5,
+      "tool_calls": 2
+    }
+  },
+  "runs": [
+    {
+      "case": "research-api",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 7089.77,
+      "active_ms": 7066.0,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": 156,
+      "errors": []
+    },
+    {
+      "case": "research-api",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": false
+      },
+      "pass": false,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 36169.43,
+      "active_ms": 36140.9,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": 939,
+      "errors": []
+    },
+    {
+      "case": "research-api",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": false
+      },
+      "pass": false,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 25594.54,
+      "active_ms": 25574.5,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": 809,
+      "errors": []
+    }
+  ]
+}

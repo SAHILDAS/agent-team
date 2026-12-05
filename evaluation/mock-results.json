@@ -1,0 +1,631 @@
+{
+  "dataset": "1.0",
+  "provider": {
+    "id": "mock",
+    "available": true,
+    "model": "scripted fixture"
+  },
+  "machine": "x86_64",
+  "metrics": {
+    "single": {
+      "passed": 11,
+      "cases": 11,
+      "mean_wall_ms": 70.17,
+      "median_wall_ms": 71.98,
+      "model_calls": 11,
+      "tool_calls": 23
+    },
+    "supervisor": {
+      "passed": 11,
+      "cases": 11,
+      "mean_wall_ms": 256.69,
+      "median_wall_ms": 252.61,
+      "model_calls": 80,
+      "tool_calls": 23
+    },
+    "parallel": {
+      "passed": 11,
+      "cases": 11,
+      "mean_wall_ms": 197.85,
+      "median_wall_ms": 197.67,
+      "model_calls": 57,
+      "tool_calls": 23
+    }
+  },
+  "runs": [
+    {
+      "case": "research-database",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 60.87,
+      "active_ms": 50.6,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-database",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 252.61,
+      "active_ms": 223.9,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-database",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 192.11,
+      "active_ms": 166.7,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-api",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 64.87,
+      "active_ms": 46.3,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-api",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 241.13,
+      "active_ms": 215.8,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-api",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 204.08,
+      "active_ms": 173.6,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-model",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 79.6,
+      "active_ms": 55.4,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-model",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 231.04,
+      "active_ms": 220.2,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-model",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 197.67,
+      "active_ms": 168.0,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-design",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 73.68,
+      "active_ms": 46.5,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-design",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 246.9,
+      "active_ms": 220.3,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-design",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 196.37,
+      "active_ms": 169.0,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-deploy",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 69.89,
+      "active_ms": 44.9,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-deploy",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 251.82,
+      "active_ms": 223.9,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "research-deploy",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 195.19,
+      "active_ms": 167.9,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-sales",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 65.58,
+      "active_ms": 48.4,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-sales",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 255.05,
+      "active_ms": 227.7,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-sales",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 199.56,
+      "active_ms": 171.8,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-revenue",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 71.98,
+      "active_ms": 45.6,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-revenue",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 255.37,
+      "active_ms": 227.0,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-revenue",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 202.68,
+      "active_ms": 174.0,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-support",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 72.38,
+      "active_ms": 46.0,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-support",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 256.37,
+      "active_ms": 229.6,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-support",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 207.5,
+      "active_ms": 177.7,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-inventory",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 66.38,
+      "active_ms": 47.2,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-inventory",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 254.85,
+      "active_ms": 229.1,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-inventory",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 198.27,
+      "active_ms": 170.2,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-performance",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 72.74,
+      "active_ms": 49.7,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-performance",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 2,
+      "wall_ms": 247.84,
+      "active_ms": 221.8,
+      "model_calls": 7,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "csv-performance",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 195.01,
+      "active_ms": 167.7,
+      "model_calls": 5,
+      "tool_calls": 2,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "mixed-sources",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 73.87,
+      "active_ms": 47.9,
+      "model_calls": 1,
+      "tool_calls": 3,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "mixed-sources",
+      "mode": "supervisor",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 3,
+      "wall_ms": 330.62,
+      "active_ms": 309.6,
+      "model_calls": 10,
+      "tool_calls": 3,
+      "input_tokens": null,
+      "errors": []
+    },
+    {
+      "case": "mixed-sources",
+      "mode": "parallel",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 187.93,
+      "active_ms": 163.6,
+      "model_calls": 7,
+      "tool_calls": 3,
+      "input_tokens": null,
+      "errors": []
+    }
+  ]
+}

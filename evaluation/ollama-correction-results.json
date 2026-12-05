@@ -1,0 +1,99 @@
+{
+  "dataset": "1.0",
+  "provider": {
+    "id": "ollama",
+    "available": true,
+    "model": "qwen3:1.7b"
+  },
+  "machine": "x86_64",
+  "metrics": {
+    "single": {
+      "passed": 1,
+      "cases": 1,
+      "mean_wall_ms": 6670.91,
+      "median_wall_ms": 6670.91,
+      "model_calls": 1,
+      "tool_calls": 2
+    },
+    "supervisor": {
+      "passed": 0,
+      "cases": 1,
+      "mean_wall_ms": 22064.41,
+      "median_wall_ms": 22064.41,
+      "model_calls": 3,
+      "tool_calls": 0
+    },
+    "parallel": {
+      "passed": 0,
+      "cases": 1,
+      "mean_wall_ms": 15731.85,
+      "median_wall_ms": 15731.85,
+      "model_calls": 2,
+      "tool_calls": 0
+    }
+  },
+  "runs": [
+    {
+      "case": "research-api",
+      "mode": "single",
+      "checks": {
+        "completed": true,
+        "citations": true,
+        "expected_content": true
+      },
+      "pass": true,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 6670.91,
+      "active_ms": 6651.1,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": 156,
+      "errors": []
+    },
+    {
+      "case": "research-api",
+      "mode": "supervisor",
+      "checks": {
+        "completed": false,
+        "citations": false,
+        "expected_content": false
+      },
+      "pass": false,
+      "plan_recorded": true,
+      "routing_decisions": 1,
+      "wall_ms": 22064.41,
+      "active_ms": 22031.9,
+      "model_calls": 3,
+      "tool_calls": 0,
+      "input_tokens": 418,
+      "errors": [
+        {
+          "reason": "Tool requested a source outside the assigned task"
+        }
+      ]
+    },
+    {
+      "case": "research-api",
+      "mode": "parallel",
+      "checks": {
+        "completed": false,
+        "citations": false,
+        "expected_content": false
+      },
+      "pass": false,
+      "plan_recorded": true,
+      "routing_decisions": 0,
+      "wall_ms": 15731.85,
+      "active_ms": 15700.6,
+      "model_calls": 2,
+      "tool_calls": 0,
+      "input_tokens": 348,
+      "errors": [
+        {
+          "reason": "Tool requested a source outside the assigned task"
+        }
+      ]
+    }
+  ]
+}
